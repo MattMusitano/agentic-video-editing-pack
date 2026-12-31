@@ -1,6 +1,6 @@
 ---
 name: master-agentic-video-edit
-description: "Core orchestrator for agentic performance video editing with HyperFrames. Load first on every video edit to enforce smart intake defaults, visual-to-script matching, pacing, safe zones, face protection, shot-cut caption timing, broadcast audio targets, export specs, and automatic Pre-Export QC."
+description: "Use when the user asks for any video edit, such as \"edit this ad\", \"edit this video\", \"make a video\", \"cut this\", \"remake this\", \"revision\", \"can you revise this\", or \"change v2\", or when they share a voiceover and footage and say \"here's my voiceover and footage, turn this into an ad\". Load first as the main editing skill: it guides the full edit in HyperFrames, calls on the supporting skills automatically, and runs a quality check before export."
 ---
 
 # Master Agentic Video Edit

@@ -1,6 +1,6 @@
 ---
 name: text-on-screen-hook-presets
-description: "Write and render curiosity-driven or ICP call-out Text-on-Screen (TOS) opening hooks in HyperFrames. Includes the self-contained Classic White preset with bundled Plus Jakarta Sans font, plus self-learning Other mode that clones any reference screenshot or video and saves it as a new preset."
+description: "Use when the user asks for text on screen at the start of a video, such as \"give me three text-on-screen hook variations\", \"new hooks\", \"hook variations\", \"text hook\", \"TOS hook\", \"change the hook\", or \"opening text\", or shares a reference for an opening hook. It writes and renders opening text hooks in the Classic White style or copies a reference style and saves it as a new preset. When asked for variations, deliver the hook copy as text in chat first, labelled V1, V2, V3, and only render after the user approves one or more."
 ---
 
 # Text-on-Screen Hook Presets
@@ -15,6 +15,12 @@ Even though **Classic White** is the default, ask the user on every edit which t
 1. **Classic White** (built-in default)
 2. **Other: Share Your Own Reference** (auto-saves to your skill)
 (Plus any custom presets the user has previously saved.)
+
+## Hook Variations: Approve Copy Before Rendering
+
+When the user asks for hook variations or new hooks (for example, "give me three text-on-screen hook variations"), first deliver the hook copy as text in chat, labelled **V1**, **V2**, **V3**. Stop there and wait for the user's feedback or approval. Do not render anything yet.
+
+If the user wants to change or improve any of the options, share the revised copy in chat and wait again. Only render after the user approves one or more versions, and render only the approved versions. Keep the rest of the video exactly as it is.
 
 ## Hook Copy & Timing Rules
 

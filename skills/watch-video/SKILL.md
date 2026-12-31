@@ -1,6 +1,6 @@
 ---
 name: watch-video
-description: "Watch and inspect a video (local file path or URL) before editing. Downloads URLs with yt-dlp, extracts timestamped visual frames with ffmpeg, pulls transcripts from captions or Whisper API, and lets your agent see faces, products, motion, and any existing text or watermarks before cutting."
+description: "Use when the user says \"watch this\", \"watch this video\", \"look at this video\", \"take a look at this clip\", or \"what's in this video\", or pastes, attaches, or shares a video link or video file to review or work from, and whenever footage needs to be inspected before editing. It downloads video links and pulls out timestamped frames and a transcript so the agent can see and understand what happens in the video."
 ---
 
 

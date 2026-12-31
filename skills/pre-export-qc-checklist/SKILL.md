@@ -1,6 +1,6 @@
 ---
 name: pre-export-qc-checklist
-description: "Automated Pre-Export Quality Control checklist run automatically by Master Agentic Video Edit before every export. Verifies HyperFrames timeline, technical specs, broadcast loudness, safe zones, face protection, caption sync, visual-to-script matching, 5-second pacing, hook timing, dead-space trim, B-roll cleanliness, end card/CTA, and clean MP4 decode."
+description: "Use when a video is about to be exported or finally rendered (run this automatically every time), or when the user asks to \"check the cut\", \"QC\", \"run QC\", \"check this video before I export\", or \"is this ready to export?\". It runs a quality check on the video and returns a pass or fix list covering visuals, text placement, captions, audio levels, and the exported file."
 ---
 
 # Pre-Export QC Checklist

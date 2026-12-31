@@ -1,6 +1,6 @@
 ---
 name: vo-cleanup-audio-mix
-description: "Clean raw voiceovers and mix broadcast-ready audio using pure FFmpeg. Trims dead space to a 0.5-second cap with a 30 to 50ms consonant safety pad, keeps an untouched raw backup, normalizes VO to -14 LUFS and music to -29 LUFS (true peak <= -1 dBTP), and fades music out over 0.5 seconds."
+description: "Use when the user shares or mentions a voiceover or VO, such as \"here's my voiceover\", \"clean up this VO\", \"the VO is too quiet\", \"fix the audio levels\", \"the music is too loud\", \"music too loud\", \"turn the music down\", \"remove pauses\", or \"cut out the dead space\". It shortens long pauses, balances voiceover and music levels, and fades the music out at the end, while keeping the original voiceover untouched."
 ---
 
 # VO Cleanup & Audio Mix

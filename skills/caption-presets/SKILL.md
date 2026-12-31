@@ -1,6 +1,6 @@
 ---
 name: caption-presets
-description: "Generate phrase-timed, shot-cut-safe video captions in HyperFrames using npx hyperframes transcribe. Includes the built-in Classic caption preset with bundled Montserrat font, plus self-learning Other mode that clones any reference screenshot or video and saves it as a new preset."
+description: "Use when the user mentions captions or subtitles, such as \"add captions\", \"add subtitles\", \"fix the captions\", \"make captions like this\" (with a reference screenshot or video), \"new caption style\", or \"change the caption style\". It generates video captions synced to speech in HyperFrames, using the Classic style or a new preset copied from a reference and saved for next time."
 ---
 
 # Caption Presets
