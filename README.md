@@ -1,6 +1,6 @@
 # Agentic Video Editing Pack — 6 Principal Creator Skills
 
-Six modular, brand-neutral video editing skills built for agentic video editing with HyperFrames, FFmpeg, and your AI coding agent (Grok Bot, Claude Code, or ChatGPT Codex).
+Six modular, brand-neutral video editing skills built for agentic video editing with HyperFrames, FFmpeg, and your AI coding agent (Grok Bot, ChatGPT Codex, or Claude Code).
 
 ## Included Skills
 
@@ -11,7 +11,7 @@ Six modular, brand-neutral video editing skills built for agentic video editing 
 5. **`vo-cleanup-audio-mix`**: Pure-FFmpeg voiceover dead-space trimming (0.5s cap + 30–50ms safety pad), untouched raw backup, broadcast loudness (`-14 LUFS` VO / `-29 LUFS` music bed, `<= -1 dBTP`), and automatic 0.5s music fade-out.
 6. **`pre-export-qc-checklist`**: Automated 12-point Pre-Export QC gate run automatically before every export.
 
-## One-Line Install (Claude Code, Codex, and Grok Bot)
+## One-Line Install (Grok Bot, Codex, and Claude Code)
 
 Install the open-source HyperFrames engine and all 6 Principal Creator skills in one go:
 
