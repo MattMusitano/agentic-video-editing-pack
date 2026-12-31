@@ -56,7 +56,7 @@ Even though **Classic** is the default, ask the user on every edit which caption
 second line here</div>
 ```
 
-## Option 2: Other — Share Your Own Reference (Auto-Saves to Your Skill)
+## Option 2: Other: Share Your Own Reference (Auto-Saves to Your Skill)
 
 When the user picks **Other**:
 1. Ask them to drop in a **screenshot or reference video** showing a caption style they love.

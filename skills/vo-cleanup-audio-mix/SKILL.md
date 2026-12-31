@@ -5,7 +5,7 @@ description: "Use when the user shares or mentions a voiceover or VO, such as \"
 
 # VO Cleanup & Audio Mix
 
-Cleans raw voiceovers and mixes broadcast-ready audio automatically using pure **FFmpeg** — zero paid audio plugins or manual DAW work.
+Cleans raw voiceovers and mixes broadcast-ready audio automatically using pure **FFmpeg**, with zero paid audio plugins or manual DAW work.
 
 ## Exact Cleanup & Mix Specs
 

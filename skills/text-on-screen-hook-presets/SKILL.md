@@ -51,7 +51,7 @@ The example above is an equal-weight two-line hook. For a single-line hook, emit
 
 Show at `0s` and hard cut off on the planned cut time (`3s` to `6s`) using GSAP (`tl.set("#tosHook", {autoAlpha:1}, 0)` and `tl.set("#tosHook", {autoAlpha:0}, TOS_OFF)`).
 
-## Option 2: Other — Share Your Own Reference (Auto-Saves to Your Skill)
+## Option 2: Other: Share Your Own Reference (Auto-Saves to Your Skill)
 
 When the user picks **Other**:
 1. Ask them to share a **screenshot or reference video** showing a text-on-screen hook style they want to match.
