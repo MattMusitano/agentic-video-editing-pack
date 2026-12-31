@@ -1,0 +1,54 @@
+/* Classic White text-on-screen hook. Verified in Chromium at 1080x1920, device-scale 1.
+   Copy fonts/PlusJakartaSans.ttf from this skill into the project's assets/fonts/.
+   Sentence case, exact approved wording. Emoji only when it is in that wording. */
+@font-face{
+  font-family:"Plus Jakarta Sans";
+  src:url("assets/fonts/PlusJakartaSans.ttf") format("truetype");
+  font-weight:200 800;
+  font-style:normal;
+}
+.tos-hook-classic-white{
+  position:absolute;
+  left:0; right:0;
+  top:var(--tos-top,294px);
+  text-align:center;
+  z-index:50;
+  pointer-events:none;
+  font-synthesis:none;
+}
+.tos-hook-classic-white .cw-line{
+  display:block;
+  width:fit-content;
+  margin-left:auto;
+  margin-right:auto;
+  box-sizing:border-box;
+  background:#FFFFFF;
+  color:#000000;
+  font-family:"Plus Jakarta Sans",sans-serif;
+  font-weight:800;
+  text-align:center;
+  border-radius:16px;
+  text-shadow:none;
+  box-shadow:none;
+  -webkit-text-stroke:0;
+}
+.tos-hook-classic-white .cw-1{
+  font-size:56px;
+  letter-spacing:-0.5px;
+  line-height:56px;
+  padding:28px 24px 12px 24px;
+}
+.tos-hook-classic-white .cw-2{
+  font-size:36px;
+  letter-spacing:-0.25px;
+  line-height:36px;
+  padding:8px 24px 14px 24px;
+  margin-top:-8px;
+}
+.tos-hook-classic-white .emoji{
+  font-family:"Apple Color Emoji","Noto Color Emoji","Segoe UI Emoji",sans-serif;
+  font-size:1em;
+  line-height:0;
+  position:relative;
+  top:2px;
+}
