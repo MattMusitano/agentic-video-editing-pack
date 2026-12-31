@@ -28,8 +28,8 @@ Even though **Classic White** is the default, ask the user on every edit which t
 - **Visual style:** Stacked native social-style white rounded pills (`#FFFFFF`), one per line, fused into a stacked wrap, with black text (`#000000`). No stroke, no drop shadow.
 - **Typography & case:** Sentence case, matching the approved wording. Bundled free font: `assets/fonts/PlusJakartaSans.ttf` (Plus Jakarta Sans ExtraBold, weight 800).
 - **Spec (1080x1920; scale proportionally for other sizes):**
-  - Line 1: `56px`, `letter-spacing: -0.5px`, `line-height: 56px`, `padding: 28px 24px 12px 24px`
-  - Line 2 (quieter parenthetical/aside): `36px`, `letter-spacing: -0.25px`, `line-height: 36px`, `padding: 8px 24px 14px 24px`, `margin-top: -8px` (for equal-weight 2-line hooks, use the Line 1 size on both)
+  - Line 1 (or a single-line hook): `56px`, `letter-spacing: -0.5px`, `line-height: 56px`, `padding: 13px 24px 12px 24px`. If this is the final line, the CSS sets its bottom padding to `29px`.
+  - Line 2 (quieter parenthetical/aside): `36px`, `letter-spacing: -0.25px`, `line-height: 36px`, `padding: 8px 24px 24px 24px`, `margin-top: -8px` (for equal-weight 2-line hooks, use `cw-line cw-1` on both lines; the CSS automatically fuses the second line)
   - Corner radius: `16px` per line
   - Default top position: `--tos-top: 294px` (move down if needed to clear a front face; never above `y = 288px`)
 - **CSS file:** Copy `presets/classic_white_hook.css` and `assets/fonts/PlusJakartaSans.ttf` into the HyperFrames project.
@@ -37,9 +37,11 @@ Even though **Classic White** is the default, ask the user on every edit which t
 ```html
 <div id="tosHook" class="tos-hook-classic-white" style="--tos-top:294px">
   <span class="cw-line cw-1">First line of your hook</span>
-  <span class="cw-line cw-2">second line if needed</span>
+  <span class="cw-line cw-1">second line if needed</span>
 </div>
 ```
+
+The example above is an equal-weight two-line hook. For a single-line hook, emit only the first `.cw-1` span. Only use `cw-line cw-2` when the second line is a smaller parenthetical aside, for example `(here is why)`. Each line is its own centred, fit-content white pill with 16px corners; do not replace them with one shared rectangle.
 
 Show at `0s` and hard cut off on the planned cut time (`3s` to `6s`) using GSAP (`tl.set("#tosHook", {autoAlpha:1}, 0)` and `tl.set("#tosHook", {autoAlpha:0}, TOS_OFF)`).
 
